@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+
+# Capacitor / iOS build artifacts
+ios/App/Pods/
+ios/App/App/public/
+ios/App/build/
+ios/DerivedData/
+.DS_Store
